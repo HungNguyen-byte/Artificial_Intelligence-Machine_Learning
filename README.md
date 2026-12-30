@@ -28,5 +28,10 @@ follow the order specified in the file
   2. 9.2: create new data (improvement)
   3. Note: must change address to avoid location errors
 
-- Full Dataset (Google Drive):
+- Training model:
+  1. Model (m): 11 -> Dummy Classifier, 12 -> Logistic Regression, 13 -> Decision Tree, 14 -> Random Forest
+  2. Data (a): m. -> old data, m.a. -> new data
+  3. Method: . -> initial experiment, .1 -> K-fold Cross-Validation, .2 Grid Search
+
+- Full Dataset (Google Drive): including raw data and processed data, they are compressed to save data
 https://drive.google.com/drive/folders/1qG9K-T47pHwDxa_WIg5FSuDat_LzV9gy?usp=sharing
