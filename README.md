@@ -9,11 +9,17 @@ follow the order specified in the file
   2. Taking Step:
 
      2.1 Take puuid of participants because it helps take matchID
+
      2.2 Filter participant to reduce the number of selected match
+
      2.3 Take basic information (out-of-match statistics) --> be able to skip
+
      2.4 Take MatchId to use it for match information.
+
      2.5 Filter the number of matchID
+
      2.6 Take Match Records
+
      2.7 Take Match Timeline
  
 - Process data:
