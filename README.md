@@ -21,6 +21,8 @@ follow the order specified in the file
      2.6 Take Match Records
 
      2.7 Take Match Timeline
+
+Note: Only take matchID from BRONZE to DIAMOND, because MASTER and above have security preventing developer from retrieving data.
  
 - Process data:
   0. 8: Basic process data
