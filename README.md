@@ -30,6 +30,8 @@ Note: Only take matchID from BRONZE to DIAMOND, because MASTER and above have se
   2. 9.2: create new data (improvement)
   3. Note: must change address to avoid location errors
 
+Note: After training with 9.1 data, 9.2 is run.
+
 - Training model:
   1. Model (m): 11 -> Dummy Classifier, 12 -> Logistic Regression, 13 -> Decision Tree, 14 -> Random Forest
   2. Data (a): m. -> old data, m.a. -> new data
