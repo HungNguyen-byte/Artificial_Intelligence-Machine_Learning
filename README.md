@@ -7,6 +7,7 @@ follow the order specified in the file
 - Collect data:
   1. Requirement: have a Riot Portal Developer account to take API (need to change api_key before run test)
   2. Taking Step:
+
      2.1 Take puuid of participants because it helps take matchID
      2.2 Filter participant to reduce the number of selected match
      2.3 Take basic information (out-of-match statistics) --> be able to skip
